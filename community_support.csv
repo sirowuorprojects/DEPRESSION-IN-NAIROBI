@@ -1,0 +1,41 @@
+program_id,organization_name,program_type,sub_county,target_group,slots_available,cost_kes,duration_weeks,active_status
+SP01,Community Mental Health Partner 01,Peer mentorship,Westlands,Youth,60,200,4,Active
+SP02,Community Mental Health Partner 02,Peer mentorship,Westlands,Youth,65,200,8,Active
+SP03,Community Mental Health Partner 03,Counselling,Langata,Caregivers,26,0,4,Active
+SP04,Community Mental Health Partner 04,Vocational training,Kamukunji,Caregivers,39,200,12,Paused
+SP05,Community Mental Health Partner 05,Vocational training,Makadara,Youth,20,500,8,Active
+SP06,Community Mental Health Partner 06,Community outreach,Ruaraka,Caregivers,54,0,24,Active
+SP07,Community Mental Health Partner 07,Support group,Makadara,Women,47,0,8,Paused
+SP08,Community Mental Health Partner 08,Livelihood grant,Langata,Youth,21,200,12,Closed
+SP09,Community Mental Health Partner 09,Vocational training,Westlands,Men,62,0,24,Active
+SP10,Community Mental Health Partner 10,Livelihood grant,Dagoretti,Women,6,0,8,Active
+SP11,Community Mental Health Partner 11,Peer mentorship,Ruaraka,Caregivers,8,0,4,Paused
+SP12,Community Mental Health Partner 12,Livelihood grant,Kasarani,Survivors,43,0,6,Closed
+SP13,Community Mental Health Partner 13,Support group,Ruaraka,Adults,10,200,6,Active
+SP14,Community Mental Health Partner 14,Support group,Langata,Youth,73,200,4,Active
+SP15,Community Mental Health Partner 15,Livelihood grant,Dagoretti,Survivors,73,500,6,Active
+SP16,Community Mental Health Partner 16,Counselling,Mathare,Caregivers,24,500,6,Active
+SP17,Community Mental Health Partner 17,Vocational training,Dagoretti,Men,68,200,4,Active
+SP18,Community Mental Health Partner 18,Counselling,Kibra,Adults,20,200,4,Active
+SP19,Community Mental Health Partner 19,Livelihood grant,Ruaraka,Survivors,55,0,8,Paused
+SP20,Community Mental Health Partner 20,Vocational training,Ruaraka,Adults,41,0,8,Active
+SP21,Community Mental Health Partner 21,Community outreach,Roysambu,Youth,77,0,4,Active
+SP22,Community Mental Health Partner 22,Counselling,Starehe,Caregivers,73,500,12,Active
+SP23,Community Mental Health Partner 23,Counselling,Kasarani,Men,46,0,6,Active
+SP24,Community Mental Health Partner 24,Livelihood grant,Embakasi,Caregivers,61,0,8,Active
+SP25,Community Mental Health Partner 25,Peer mentorship,Kamukunji,Adults,70,0,6,Paused
+SP26,Community Mental Health Partner 26,Livelihood grant,Starehe,Survivors,13,200,24,Active
+SP27,Community Mental Health Partner 27,Counselling,Kibra,Youth,68,500,4,Active
+SP28,Community Mental Health Partner 28,Vocational training,Ruaraka,Youth,26,0,12,Closed
+SP29,Community Mental Health Partner 29,Peer mentorship,Kasarani,Caregivers,38,500,24,Active
+SP30,Community Mental Health Partner 30,Livelihood grant,Makadara,Survivors,59,0,24,Active
+SP31,Community Mental Health Partner 31,Livelihood grant,Starehe,Survivors,33,0,24,Closed
+SP32,Community Mental Health Partner 32,Counselling,Makadara,Adults,42,500,4,Active
+SP33,Community Mental Health Partner 33,Counselling,Kamukunji,Caregivers,22,0,8,Active
+SP34,Community Mental Health Partner 34,Community outreach,Makadara,Caregivers,75,1000,4,Paused
+SP35,Community Mental Health Partner 35,Livelihood grant,Kamukunji,Women,69,0,8,Active
+SP36,Community Mental Health Partner 36,Counselling,Kasarani,Caregivers,5,0,24,Active
+SP37,Community Mental Health Partner 37,Support group,Mathare,Youth,8,500,24,Active
+SP38,Community Mental Health Partner 38,Peer mentorship,Westlands,Adults,8,0,12,Paused
+SP39,Community Mental Health Partner 39,Support group,Kamukunji,Survivors,31,1000,8,Active
+SP40,Community Mental Health Partner 40,Peer mentorship,Dagoretti,Caregivers,47,1000,24,Active

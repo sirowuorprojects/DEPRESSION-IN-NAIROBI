@@ -1,0 +1,121 @@
+patient_id,age,gender,sub_county,employment_status,monthly_income_kes,depression_severity,stress_level,treatment_status,referral_source
+P001,56,Female,Langata,Casual worker,5000,Moderate,Medium,In treatment,Religious leader
+P002,46,Female,Westlands,Employed,45000,Moderate,Medium,Not started,Community health worker
+P003,32,Female,Kamukunji,Employed,15000,Moderate,High,In treatment,NGO
+P004,60,Male,Makadara,Unemployed,10000,Severe,Medium,In treatment,Religious leader
+P005,25,Male,Kibra,Self-employed,10000,Moderate,Medium,In treatment,Religious leader
+P006,38,Male,Makadara,Unemployed,0,Moderate,Medium,In treatment,Self
+P007,56,Female,Kibra,Student,0,Moderate,Medium,In treatment,Family
+P008,36,Female,Embakasi,Unemployed,15000,Mild,Medium,In treatment,Family
+P009,40,Male,Embakasi,Casual worker,10000,Mild,High,Completed,Self
+P010,28,Male,Embakasi,Unemployed,5000,Mild,Medium,Not started,Community health worker
+P011,28,Male,Langata,Student,45000,Mild,Medium,In treatment,Hospital
+P012,41,Male,Makadara,Employed,20000,Mild,Medium,In treatment,NGO
+P013,53,Female,Kibra,Unemployed,0,Mild,Medium,In treatment,Self
+P014,57,Female,Kamukunji,Student,45000,Severe,High,In treatment,NGO
+P015,41,Female,Kasarani,Employed,45000,Moderate,Low,Completed,Hospital
+P016,20,Female,Kamukunji,Employed,60000,Minimal,Medium,Dropped out,Hospital
+P017,39,Female,Kasarani,Casual worker,0,Mild,Medium,Not started,NGO
+P018,19,Female,Starehe,Student,20000,Minimal,Medium,Not started,Community health worker
+P019,41,Male,Kamukunji,Employed,10000,Moderate,High,In treatment,Family
+P020,61,Female,Westlands,Unemployed,15000,Moderate,Low,Not started,NGO
+P021,47,Female,Westlands,Unemployed,45000,Severe,High,In treatment,Family
+P022,55,Male,Dagoretti,Student,15000,Mild,Low,Dropped out,Self
+P023,19,Female,Makadara,Employed,20000,Severe,High,Not started,NGO
+P024,38,Female,Kasarani,Employed,30000,Severe,Low,Not started,Family
+P025,50,Male,Kasarani,Employed,20000,Minimal,Low,Not started,Hospital
+P026,29,Female,Mathare,Unemployed,10000,Moderate,High,Completed,Family
+P027,39,Female,Ruaraka,Self-employed,5000,Moderate,High,In treatment,NGO
+P028,61,Female,Makadara,Employed,10000,Moderate,High,Not started,Self
+P029,42,Female,Langata,Casual worker,30000,Mild,Medium,Dropped out,Religious leader
+P030,44,Male,Dagoretti,Unemployed,0,Moderate,High,Completed,Hospital
+P031,59,Male,Langata,Employed,10000,Moderate,Low,Not started,Self
+P032,45,Male,Langata,Employed,5000,Severe,High,In treatment,Community health worker
+P033,33,Male,Langata,Employed,15000,Severe,Medium,Completed,Religious leader
+P034,32,Male,Makadara,Casual worker,30000,Moderate,High,Not started,Community health worker
+P035,64,Female,Langata,Self-employed,30000,Severe,High,Not started,Self
+P036,61,Male,Westlands,Self-employed,5000,Moderate,High,Not started,Community health worker
+P037,20,Female,Ruaraka,Self-employed,30000,Moderate,Medium,Not started,Community health worker
+P038,54,Male,Ruaraka,Unemployed,15000,Moderate,Medium,Completed,Hospital
+P039,24,Male,Embakasi,Student,5000,Minimal,High,Dropped out,Hospital
+P040,38,Female,Starehe,Employed,15000,Moderate,Low,Not started,Family
+P041,26,Female,Kasarani,Self-employed,10000,Moderate,High,Not started,Self
+P042,56,Female,Mathare,Employed,10000,Moderate,High,Not started,Hospital
+P043,35,Female,Kasarani,Employed,15000,Severe,Low,Not started,Family
+P044,21,Male,Starehe,Unemployed,5000,Mild,High,Completed,Self
+P045,42,Male,Mathare,Employed,5000,Moderate,Medium,Not started,NGO
+P046,31,Female,Makadara,Employed,10000,Moderate,High,Not started,Hospital
+P047,26,Female,Kamukunji,Unemployed,5000,Moderate,High,Not started,Hospital
+P048,43,Female,Makadara,Casual worker,10000,Moderate,Low,In treatment,NGO
+P049,19,Female,Kasarani,Employed,15000,Severe,Medium,Not started,Community health worker
+P050,37,Female,Kasarani,Employed,20000,Moderate,High,Completed,NGO
+P051,45,Female,Mathare,Student,20000,Minimal,Medium,Not started,Community health worker
+P052,64,Male,Mathare,Student,20000,Minimal,Medium,Completed,Self
+P053,24,Female,Starehe,Unemployed,20000,Moderate,Medium,In treatment,Family
+P054,61,Female,Langata,Unemployed,15000,Mild,Medium,Not started,Community health worker
+P055,25,Male,Makadara,Self-employed,5000,Mild,Medium,In treatment,Hospital
+P056,64,Female,Mathare,Employed,10000,Moderate,Medium,Completed,Self
+P057,52,Male,Kibra,Casual worker,10000,Mild,Low,Dropped out,Self
+P058,31,Male,Starehe,Casual worker,0,Moderate,High,In treatment,Family
+P059,34,Female,Westlands,Employed,10000,Moderate,Low,In treatment,Family
+P060,53,Female,Kasarani,Employed,10000,Moderate,Low,Dropped out,Hospital
+P061,57,Female,Starehe,Casual worker,20000,Mild,Low,In treatment,Family
+P062,21,Female,Makadara,Unemployed,45000,Moderate,Low,Not started,Community health worker
+P063,19,Female,Mathare,Self-employed,10000,Mild,Medium,Dropped out,Community health worker
+P064,23,Male,Kasarani,Self-employed,5000,Moderate,Medium,Not started,Community health worker
+P065,59,Female,Kamukunji,Self-employed,0,Mild,High,In treatment,NGO
+P066,21,Female,Starehe,Casual worker,30000,Severe,Low,Not started,Family
+P067,46,Female,Dagoretti,Casual worker,30000,Moderate,High,Not started,Hospital
+P068,35,Male,Kasarani,Casual worker,5000,Severe,High,Not started,Family
+P069,43,Female,Makadara,Self-employed,15000,Moderate,Medium,Completed,Family
+P070,61,Female,Embakasi,Student,0,Mild,High,Not started,Religious leader
+P071,51,Female,Kibra,Self-employed,0,Severe,High,Not started,Self
+P072,27,Male,Roysambu,Self-employed,5000,Mild,Low,Not started,Self
+P073,53,Female,Langata,Employed,5000,Mild,Medium,In treatment,Hospital
+P074,31,Male,Roysambu,Student,60000,Minimal,High,Dropped out,Self
+P075,48,Male,Makadara,Student,15000,Moderate,High,In treatment,NGO
+P076,65,Female,Westlands,Self-employed,10000,Moderate,Low,In treatment,Family
+P077,32,Male,Westlands,Student,20000,Mild,High,Completed,NGO
+P078,25,Female,Embakasi,Self-employed,30000,Severe,High,In treatment,Hospital
+P079,31,Male,Langata,Employed,45000,Minimal,High,Not started,Community health worker
+P080,40,Male,Dagoretti,Unemployed,0,Mild,High,Not started,Religious leader
+P081,57,Female,Embakasi,Employed,10000,Mild,High,Not started,Family
+P082,38,Female,Ruaraka,Unemployed,0,Minimal,Low,In treatment,Religious leader
+P083,33,Male,Roysambu,Employed,5000,Moderate,Medium,In treatment,Self
+P084,62,Female,Embakasi,Self-employed,0,Moderate,Medium,Completed,Community health worker
+P085,35,Female,Roysambu,Unemployed,15000,Moderate,High,Not started,Family
+P086,64,Female,Kasarani,Self-employed,10000,Mild,Medium,In treatment,Community health worker
+P087,41,Male,Westlands,Unemployed,5000,Mild,Medium,In treatment,Self
+P088,43,Male,Kasarani,Self-employed,5000,Minimal,High,Not started,NGO
+P089,42,Female,Kibra,Unemployed,10000,Severe,Medium,Completed,NGO
+P090,62,Female,Ruaraka,Employed,5000,Minimal,High,In treatment,Religious leader
+P091,58,Female,Langata,Unemployed,10000,Moderate,High,Not started,Self
+P092,46,Male,Dagoretti,Student,0,Severe,Medium,In treatment,Community health worker
+P093,32,Female,Roysambu,Unemployed,5000,Moderate,Medium,In treatment,Community health worker
+P094,62,Male,Dagoretti,Casual worker,10000,Severe,Medium,In treatment,Family
+P095,18,Female,Roysambu,Employed,15000,Mild,Medium,In treatment,Family
+P096,42,Male,Makadara,Unemployed,5000,Moderate,Medium,In treatment,Family
+P097,24,Female,Embakasi,Casual worker,0,Moderate,Medium,Completed,Hospital
+P098,26,Female,Kibra,Self-employed,0,Moderate,Medium,Not started,Community health worker
+P099,41,Female,Westlands,Unemployed,45000,Minimal,Low,Not started,Family
+P100,18,Male,Mathare,Self-employed,10000,Minimal,Medium,Not started,Self
+P101,61,Male,Roysambu,Self-employed,15000,Minimal,Medium,Completed,Self
+P102,25,Female,Dagoretti,Student,30000,Moderate,Medium,Not started,Self
+P103,41,Male,Kibra,Employed,0,Severe,Medium,Completed,Religious leader
+P104,28,Male,Kamukunji,Employed,30000,Moderate,High,In treatment,Self
+P105,34,Female,Kamukunji,Self-employed,10000,Minimal,High,Completed,Self
+P106,25,Female,Kasarani,Casual worker,0,Severe,Low,Dropped out,Family
+P107,52,Female,Westlands,Self-employed,10000,Mild,High,Completed,NGO
+P108,52,Female,Mathare,Employed,20000,Mild,Medium,Completed,Religious leader
+P109,50,Male,Makadara,Self-employed,10000,Minimal,High,In treatment,NGO
+P110,22,Male,Dagoretti,Student,60000,Moderate,Medium,In treatment,Hospital
+P111,59,Male,Mathare,Employed,10000,Mild,High,Not started,Community health worker
+P112,56,Female,Embakasi,Unemployed,20000,Moderate,High,Not started,Self
+P113,58,Female,Embakasi,Self-employed,10000,Severe,High,In treatment,Religious leader
+P114,45,Male,Dagoretti,Unemployed,20000,Minimal,High,In treatment,Hospital
+P115,24,Male,Langata,Unemployed,15000,Moderate,Low,Not started,Community health worker
+P116,26,Male,Makadara,Unemployed,0,Mild,Low,In treatment,Hospital
+P117,25,Male,Kibra,Employed,0,Mild,High,Completed,Hospital
+P118,29,Male,Roysambu,Employed,0,Moderate,Medium,In treatment,Community health worker
+P119,51,Female,Langata,Casual worker,0,Mild,High,Completed,Religious leader
+P120,50,Female,Roysambu,Student,0,Moderate,Low,Completed,NGO

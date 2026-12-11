@@ -1,0 +1,31 @@
+center_id,center_name,sub_county,ownership,facility_level,service_type,cost_band,accepts_shif,inpatient_beds
+CC01,Nairobi Care Centre 01,Ruaraka,Private,Level 3,Integrated mental health,Free,Yes,45.0
+CC02,Nairobi Care Centre 02,Roysambu,NGO,Level 4,Outpatient counselling,"Low (under KES 2,000)",Unknown,
+CC03,Nairobi Care Centre 03,Makadara,Public,Level 5,Integrated mental health,Free,Yes,30.0
+CC04,Nairobi Care Centre 04,Langata,Public,Level 2,Integrated mental health,Free,Yes,30.0
+CC05,Nairobi Care Centre 05,Roysambu,Public,Level 4,Outpatient counselling,"Medium (KES 2,000-10,000)",Yes,
+CC06,Nairobi Care Centre 06,Roysambu,Public,Level 3,Psychiatric clinic,"Medium (KES 2,000-10,000)",Yes,0.0
+CC07,Nairobi Care Centre 07,Mathare,Private,Level 4,Community outreach,"Medium (KES 2,000-10,000)",Yes,15.0
+CC08,Nairobi Care Centre 08,Kibra,NGO,Level 2,Inpatient rehabilitation,"Low (under KES 2,000)",Yes,5.0
+CC09,Nairobi Care Centre 09,Kasarani,Public,Level 4,Integrated mental health,"Low (under KES 2,000)",No,30.0
+CC10,Nairobi Care Centre 10,Starehe,Public,Level 4,Community outreach,"High (above KES 10,000)",Yes,45.0
+CC11,Nairobi Care Centre 11,Kamukunji,Private,Level 5,Psychiatric clinic,"Low (under KES 2,000)",Yes,5.0
+CC12,Nairobi Care Centre 12,Westlands,NGO,Level 4,Inpatient rehabilitation,"Low (under KES 2,000)",No,0.0
+CC13,Nairobi Care Centre 13,Ruaraka,Private,Level 3,Inpatient rehabilitation,Free,No,20.0
+CC14,Nairobi Care Centre 14,Mathare,Private,Level 4,Integrated mental health,"Low (under KES 2,000)",Yes,0.0
+CC15,Nairobi Care Centre 15,Kasarani,Public,Level 4,Outpatient counselling,"Low (under KES 2,000)",Yes,
+CC16,Nairobi Care Centre 16,Kibra,Public,Level 4,Psychiatric clinic,"Low (under KES 2,000)",Yes,5.0
+CC17,Nairobi Care Centre 17,Langata,NGO,Level 2,Integrated mental health,"Medium (KES 2,000-10,000)",Yes,15.0
+CC18,Nairobi Care Centre 18,Kamukunji,NGO,Level 5,Psychiatric clinic,"Low (under KES 2,000)",No,
+CC19,Nairobi Care Centre 19,Mathare,Public,Level 4,Outpatient counselling,"Medium (KES 2,000-10,000)",Yes,
+CC20,Nairobi Care Centre 20,Kibra,NGO,Level 4,Outpatient counselling,"Medium (KES 2,000-10,000)",Yes,
+CC21,Nairobi Care Centre 21,Ruaraka,Private,Level 3,Integrated mental health,"Medium (KES 2,000-10,000)",No,10.0
+CC22,Nairobi Care Centre 22,Starehe,NGO,Level 4,Outpatient counselling,"Medium (KES 2,000-10,000)",Yes,
+CC23,Nairobi Care Centre 23,Starehe,Private,Level 3,Community outreach,"High (above KES 10,000)",Yes,20.0
+CC24,Nairobi Care Centre 24,Mathare,Private,Level 4,Inpatient rehabilitation,Free,Yes,30.0
+CC25,Nairobi Care Centre 25,Starehe,Private,Level 2,Integrated mental health,Free,Unknown,0.0
+CC26,Nairobi Care Centre 26,Kasarani,Private,Level 4,Psychiatric clinic,Free,Yes,
+CC27,Nairobi Care Centre 27,Kasarani,Public,Level 5,Community outreach,"Medium (KES 2,000-10,000)",No,
+CC28,Nairobi Care Centre 28,Westlands,Public,Level 2,Integrated mental health,"High (above KES 10,000)",Yes,15.0
+CC29,Nairobi Care Centre 29,Mathare,Private,Level 5,Outpatient counselling,Free,Yes,
+CC30,Nairobi Care Centre 30,Westlands,Faith-based,Level 3,Outpatient counselling,"High (above KES 10,000)",No,

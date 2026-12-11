@@ -1,0 +1,301 @@
+session_id,patient_id,center_id,session_type,session_date,sessions_attended,cost_kes,outcome_score_before,outcome_score_after,follow_up_status
+S001,P010,CC05,Individual therapy,2025-09-27,10,1500,11,12,Missed
+S002,P073,CC29,Psychiatric review,2025-06-03,5,1000,20,11,Completed
+S003,P078,CC22,Family counselling,2026-09-06,10,500,12,12,
+S004,P077,CC05,Psychiatric review,2026-10-24,12,1500,10,7,Completed
+S005,P057,CC30,Family counselling,2025-03-24,5,1500,9,17,Missed
+S006,P025,CC23,Family counselling,2026-09-14,3,0,10,13,Not required
+S007,P002,CC02,Group therapy,2026-03-02,7,0,9,8,Missed
+S008,P064,CC30,Group therapy,2025-10-02,6,1500,12,5,Completed
+S009,P035,CC27,Individual therapy,2025-10-11,4,1500,5,7,Missed
+S010,P007,CC21,Group therapy,2025-06-22,2,15000,20,13,Scheduled
+S011,P085,CC22,Psychiatric review,2025-11-23,12,2500,15,10,Completed
+S012,P018,CC06,Family counselling,2025-03-04,9,8000,11,8,Completed
+S013,P067,CC15,Individual therapy,2025-03-14,1,1500,19,6,Completed
+S014,P042,CC21,Individual therapy,2026-09-28,11,500,14,4,Scheduled
+S015,P118,CC10,Psychiatric review,2026-01-10,4,0,14,16,Not required
+S016,P039,CC23,Individual therapy,2026-09-25,1,2500,20,11,Missed
+S017,P041,CC26,Individual therapy,2026-05-23,6,1500,15,15,Completed
+S018,P113,CC24,Individual therapy,2026-02-02,4,0,6,14,Not required
+S019,P075,CC07,Individual therapy,2025-04-30,5,500,19,3,Completed
+S020,P103,CC05,Individual therapy,2026-03-13,5,8000,18,3,
+S021,P024,CC01,Group therapy,2026-11-07,9,1000,13,15,Completed
+S022,P060,CC13,Group therapy,2026-04-10,1,1000,5,6,Scheduled
+S023,P046,CC21,Family counselling,2025-10-13,2,1000,15,9,Missed
+S024,P019,CC26,Group therapy,2025-09-22,6,0,20,3,Missed
+S025,P068,CC18,Psychiatric review,2025-11-16,5,500,14,11,Missed
+S026,P090,CC13,Individual therapy,2026-11-04,11,500,10,6,
+S027,P102,CC21,Individual therapy,2026-01-11,7,0,13,5,Missed
+S028,P042,CC21,Psychiatric review,2025-03-30,3,2500,5,3,Completed
+S029,P032,CC18,Individual therapy,2026-10-16,3,500,8,12,Not required
+S030,P039,CC05,Group therapy,2025-07-22,10,4000,20,6,Missed
+S031,P109,CC13,Psychiatric review,2025-11-30,2,4000,8,11,Completed
+S032,P110,CC04,Psychiatric review,2025-08-10,3,0,19,15,Not required
+S033,P036,CC17,Individual therapy,2025-02-10,10,1500,13,16,Scheduled
+S034,P104,CC03,Individual therapy,2025-03-09,1,1000,15,12,Missed
+S035,P101,CC17,Psychiatric review,2026-05-29,5,4000,9,8,Not required
+S036,P097,CC28,Individual therapy,2026-09-29,12,0,9,8,Missed
+S037,P036,CC11,Psychiatric review,2026-09-14,5,1500,10,3,Missed
+S038,P003,CC21,Psychiatric review,2026-08-21,12,1500,5,12,Missed
+S039,P073,CC20,Crisis support,2026-09-24,11,500,5,4,Completed
+S040,P008,CC23,Individual therapy,2025-05-07,7,0,19,13,Not required
+S041,P097,CC21,Family counselling,2025-09-12,4,1500,13,8,Scheduled
+S042,P070,CC26,Group therapy,2026-11-26,3,2500,7,4,Scheduled
+S043,P041,CC30,Group therapy,2025-01-16,1,500,8,5,Completed
+S044,P103,CC04,Individual therapy,2026-04-22,12,1500,5,6,Completed
+S045,P068,CC02,Psychiatric review,2025-03-03,8,500,13,13,Completed
+S046,P013,CC20,Individual therapy,2026-03-08,3,1500,19,7,Not required
+S047,P049,CC16,Group therapy,2026-11-01,2,0,12,17,Completed
+S048,P060,CC28,Individual therapy,2025-09-25,11,4000,6,11,Completed
+S049,P002,CC18,Family counselling,2025-02-04,4,500,12,14,Scheduled
+S050,P060,CC08,Family counselling,2026-07-30,3,500,19,17,Completed
+S051,P005,CC03,Psychiatric review,2026-05-09,1,0,20,17,Completed
+S052,P044,CC09,Individual therapy,2026-07-16,3,0,11,6,Scheduled
+S053,P027,CC29,Individual therapy,2026-04-14,12,1000,15,15,Completed
+S054,P032,CC20,Psychiatric review,2026-10-23,2,500,10,13,Scheduled
+S055,P021,CC29,Group therapy,2025-11-21,8,4000,5,11,Scheduled
+S056,P008,CC06,Individual therapy,2025-10-31,6,0,19,13,Completed
+S057,P102,CC10,Psychiatric review,2025-10-03,9,500,11,12,Scheduled
+S058,P072,CC21,Crisis support,2026-11-15,8,500,14,5,Missed
+S059,P050,CC10,Psychiatric review,2025-07-20,10,0,11,10,Not required
+S060,P067,CC13,Psychiatric review,2026-03-21,3,0,17,14,Completed
+S061,P118,CC17,Crisis support,2025-11-20,5,500,18,3,
+S062,P044,CC09,Individual therapy,2025-02-04,7,1000,13,13,Completed
+S063,P058,CC17,Group therapy,2026-04-27,5,500,5,11,Completed
+S064,P003,CC24,Crisis support,2026-04-25,8,1000,6,11,
+S065,P086,CC09,Individual therapy,2025-03-06,12,1000,15,12,Scheduled
+S066,P070,CC09,Psychiatric review,2025-01-08,5,0,13,4,Not required
+S067,P002,CC01,Psychiatric review,2025-10-28,1,1000,17,6,Scheduled
+S068,P087,CC02,Psychiatric review,2025-12-09,5,15000,13,15,Completed
+S069,P044,CC28,Psychiatric review,2026-03-07,4,1000,17,10,Scheduled
+S070,P002,CC16,Crisis support,2026-02-28,6,1500,10,9,Missed
+S071,P102,CC29,Family counselling,2025-11-28,3,500,10,3,Completed
+S072,P081,CC01,Individual therapy,2026-03-14,11,2500,8,7,Missed
+S073,P035,CC10,Family counselling,2026-08-11,5,2500,8,9,Completed
+S074,P098,CC18,Individual therapy,2025-06-23,2,1000,9,17,Completed
+S075,P087,CC26,Group therapy,2026-07-13,11,15000,7,6,Scheduled
+S076,P030,CC28,Group therapy,2026-06-11,6,0,5,17,Completed
+S077,P116,CC08,Group therapy,2026-10-21,12,0,19,17,Not required
+S078,P008,CC21,Group therapy,2025-01-26,6,2500,5,3,Completed
+S079,P022,CC28,Crisis support,2026-08-28,5,2500,16,11,Not required
+S080,P044,CC11,Psychiatric review,2026-02-10,6,0,20,16,Not required
+S081,P058,CC23,Psychiatric review,2025-08-20,11,500,19,7,Completed
+S082,P036,CC02,Individual therapy,2026-06-17,7,0,17,13,Completed
+S083,P069,CC08,Crisis support,2026-07-04,12,500,11,4,Scheduled
+S084,P077,CC27,Crisis support,2026-05-20,5,2500,20,10,Scheduled
+S085,P093,CC22,Family counselling,2026-10-31,1,1000,5,13,Scheduled
+S086,P031,CC08,Individual therapy,2025-06-28,8,500,5,15,Completed
+S087,P047,CC17,Individual therapy,2025-05-12,4,500,7,4,Completed
+S088,P055,CC15,Individual therapy,2026-03-31,9,0,14,5,Completed
+S089,P080,CC17,Individual therapy,2025-12-14,10,500,19,16,Completed
+S090,P106,CC28,Group therapy,2026-06-24,12,1500,8,12,Completed
+S091,P062,CC23,Crisis support,2026-02-10,6,15000,20,3,Missed
+S092,P030,CC24,Group therapy,2025-03-17,1,4000,20,13,Missed
+S093,P055,CC13,Individual therapy,2026-08-02,3,0,20,4,Scheduled
+S094,P016,CC19,Individual therapy,2026-05-07,3,4000,8,16,Scheduled
+S095,P012,CC05,Individual therapy,2025-07-13,10,2500,6,9,Missed
+S096,P017,CC12,Individual therapy,2025-06-11,12,2500,5,12,Completed
+S097,P016,CC01,Individual therapy,2025-12-13,12,1000,7,4,Missed
+S098,P012,CC23,Individual therapy,2025-12-27,4,500,15,8,Completed
+S099,P008,CC05,Family counselling,2026-08-07,6,500,8,17,Completed
+S100,P084,CC08,Crisis support,2025-03-28,7,0,7,5,Scheduled
+S101,P003,CC13,Group therapy,2025-09-19,10,0,12,6,Scheduled
+S102,P016,CC08,Group therapy,2025-08-02,4,500,18,13,Completed
+S103,P030,CC25,Family counselling,2026-10-27,6,1000,14,17,Completed
+S104,P109,CC23,Individual therapy,2026-07-27,11,2500,5,15,Missed
+S105,P023,CC11,Individual therapy,2025-09-19,1,1000,18,10,Not required
+S106,P092,CC01,Family counselling,2025-10-10,8,0,6,16,Completed
+S107,P115,CC13,Individual therapy,2026-10-10,7,8000,17,5,Missed
+S108,P104,CC19,Psychiatric review,2026-04-12,11,8000,11,12,Completed
+S109,P118,CC24,Group therapy,2026-01-15,11,2500,8,8,Completed
+S110,P005,CC03,Individual therapy,2025-12-28,9,15000,12,3,Missed
+S111,P084,CC24,Individual therapy,2026-03-25,3,1000,15,9,Completed
+S112,P104,CC17,Family counselling,2026-03-17,2,15000,17,10,Completed
+S113,P120,CC05,Individual therapy,2025-04-03,1,0,7,13,Scheduled
+S114,P108,CC20,Individual therapy,2026-09-13,3,500,10,16,Completed
+S115,P065,CC21,Psychiatric review,2026-02-28,5,0,13,10,Not required
+S116,P030,CC08,Group therapy,2025-05-22,11,0,5,5,Not required
+S117,P021,CC26,Individual therapy,2025-10-18,2,0,5,16,Missed
+S118,P084,CC14,Family counselling,2026-03-08,12,1500,12,12,Missed
+S119,P070,CC04,Group therapy,2026-11-20,3,2500,7,3,Completed
+S120,P022,CC11,Family counselling,2026-10-15,4,1000,9,11,Completed
+S121,P082,CC20,Family counselling,2025-02-18,7,0,5,15,Scheduled
+S122,P072,CC15,Psychiatric review,2025-10-29,3,2500,9,8,Completed
+S123,P103,CC19,Group therapy,2025-07-09,9,1500,15,13,Completed
+S124,P032,CC07,Crisis support,2025-05-16,8,500,20,11,
+S125,P033,CC19,Individual therapy,2026-07-09,4,1500,10,9,Completed
+S126,P117,CC28,Psychiatric review,2026-02-08,1,500,12,3,Completed
+S127,P016,CC19,Individual therapy,2026-08-25,1,500,17,14,Completed
+S128,P076,CC11,Individual therapy,2025-12-07,1,8000,20,14,Completed
+S129,P038,CC26,Individual therapy,2025-11-14,1,500,20,3,Missed
+S130,P116,CC05,Crisis support,2026-09-10,8,1000,18,8,Scheduled
+S131,P098,CC05,Crisis support,2025-12-29,3,4000,7,7,Completed
+S132,P014,CC30,Individual therapy,2026-01-17,6,1500,7,11,Not required
+S133,P036,CC22,Individual therapy,2025-08-21,3,0,16,4,Completed
+S134,P097,CC08,Psychiatric review,2025-12-10,11,0,20,10,Scheduled
+S135,P023,CC10,Group therapy,2026-07-03,5,0,15,13,Completed
+S136,P114,CC06,Individual therapy,2026-07-07,7,1500,15,7,Not required
+S137,P109,CC15,Psychiatric review,2026-06-13,2,1000,14,4,Scheduled
+S138,P066,CC16,Group therapy,2026-07-25,6,0,13,15,Missed
+S139,P105,CC28,Crisis support,2025-07-02,6,8000,8,12,Not required
+S140,P085,CC17,Individual therapy,2025-02-10,11,1000,19,13,Completed
+S141,P002,CC08,Group therapy,2026-07-05,3,500,8,13,
+S142,P091,CC08,Group therapy,2026-02-01,6,1000,16,14,Missed
+S143,P073,CC25,Family counselling,2026-05-09,10,1500,11,8,Missed
+S144,P065,CC09,Group therapy,2026-10-21,10,0,6,12,Missed
+S145,P075,CC02,Psychiatric review,2025-11-29,5,500,12,10,Scheduled
+S146,P067,CC15,Individual therapy,2025-05-07,12,2500,10,6,Scheduled
+S147,P052,CC18,Family counselling,2026-07-12,2,1000,7,4,Completed
+S148,P062,CC03,Group therapy,2026-07-11,9,1000,13,14,Scheduled
+S149,P023,CC17,Individual therapy,2025-01-01,8,1000,9,13,Completed
+S150,P026,CC04,Psychiatric review,2025-06-17,3,0,12,7,Not required
+S151,P068,CC30,Individual therapy,2026-09-12,8,0,11,17,Not required
+S152,P082,CC04,Individual therapy,2025-01-19,9,1000,18,14,Completed
+S153,P055,CC14,Family counselling,2025-11-28,3,0,12,4,Not required
+S154,P006,CC09,Group therapy,2026-08-07,3,0,11,4,Missed
+S155,P035,CC09,Psychiatric review,2026-04-01,2,4000,7,17,Completed
+S156,P022,CC25,Individual therapy,2025-04-19,8,15000,6,8,Scheduled
+S157,P043,CC26,Family counselling,2025-09-25,10,2500,20,13,Completed
+S158,P015,CC23,Individual therapy,2026-03-21,1,4000,11,12,Missed
+S159,P086,CC30,Group therapy,2025-08-28,8,500,7,11,Completed
+S160,P060,CC18,Crisis support,2025-10-28,7,15000,7,15,Missed
+S161,P101,CC10,Family counselling,2026-08-25,7,0,6,6,Scheduled
+S162,P116,CC21,Group therapy,2025-04-13,3,8000,8,8,Missed
+S163,P106,CC04,Individual therapy,2025-09-07,1,15000,20,9,Not required
+S164,P012,CC12,Family counselling,2026-03-29,4,1500,12,15,Missed
+S165,P111,CC27,Group therapy,2026-06-04,9,15000,16,13,
+S166,P049,CC08,Family counselling,2025-06-02,5,1000,5,8,Not required
+S167,P042,CC02,Family counselling,2025-06-23,1,500,5,10,Not required
+S168,P038,CC22,Individual therapy,2025-12-09,5,1000,16,6,Not required
+S169,P082,CC13,Individual therapy,2026-11-01,8,1000,18,14,Missed
+S170,P045,CC21,Psychiatric review,2026-03-07,8,0,9,17,Missed
+S171,P035,CC16,Individual therapy,2026-11-20,5,1500,15,3,Scheduled
+S172,P030,CC28,Individual therapy,2026-11-18,12,15000,9,9,Completed
+S173,P088,CC02,Crisis support,2026-10-20,9,0,15,5,Completed
+S174,P106,CC11,Group therapy,2025-11-20,1,2500,16,16,Completed
+S175,P030,CC10,Family counselling,2026-11-04,4,8000,5,8,Completed
+S176,P078,CC15,Group therapy,2026-10-01,3,8000,10,4,
+S177,P006,CC17,Group therapy,2026-02-24,2,15000,5,11,Not required
+S178,P067,CC08,Individual therapy,2026-08-17,8,1000,9,3,Not required
+S179,P080,CC18,Individual therapy,2026-04-30,7,15000,13,8,Completed
+S180,P007,CC23,Individual therapy,2026-10-21,9,2500,16,8,Scheduled
+S181,P052,CC09,Group therapy,2026-02-16,2,0,18,7,Scheduled
+S182,P014,CC25,Family counselling,2025-03-25,4,1000,9,15,Completed
+S183,P073,CC08,Group therapy,2025-04-23,6,1500,10,7,Scheduled
+S184,P015,CC27,Group therapy,2025-11-28,11,500,12,3,Scheduled
+S185,P021,CC14,Group therapy,2026-01-13,3,1500,15,12,Not required
+S186,P035,CC28,Individual therapy,2026-10-17,8,1500,5,14,Missed
+S187,P066,CC26,Group therapy,2025-02-10,3,0,18,7,Completed
+S188,P091,CC25,Individual therapy,2025-04-15,12,1000,6,4,Scheduled
+S189,P002,CC18,Individual therapy,2025-07-21,2,2500,20,9,Completed
+S190,P035,CC22,Individual therapy,2026-03-26,3,1000,13,5,Scheduled
+S191,P082,CC20,Group therapy,2025-09-23,11,0,7,15,Not required
+S192,P078,CC30,Family counselling,2025-07-29,6,0,10,17,Completed
+S193,P020,CC20,Individual therapy,2026-07-17,2,500,9,6,Completed
+S194,P082,CC21,Individual therapy,2025-04-28,8,8000,15,5,Completed
+S195,P010,CC12,Psychiatric review,2026-01-12,1,0,6,5,Scheduled
+S196,P025,CC19,Individual therapy,2026-07-05,7,1500,18,6,Completed
+S197,P066,CC14,Family counselling,2026-06-24,2,0,19,7,Missed
+S198,P025,CC17,Group therapy,2025-03-25,10,500,11,3,Missed
+S199,P054,CC24,Group therapy,2026-03-30,12,4000,8,6,Scheduled
+S200,P033,CC21,Group therapy,2026-10-29,6,2500,5,14,Completed
+S201,P036,CC03,Individual therapy,2026-09-21,12,0,17,14,Completed
+S202,P095,CC26,Psychiatric review,2026-05-29,2,1000,8,13,Not required
+S203,P014,CC30,Group therapy,2026-08-28,2,0,10,10,Completed
+S204,P065,CC23,Family counselling,2026-11-09,10,1000,11,12,Completed
+S205,P110,CC07,Individual therapy,2026-01-22,8,1500,19,9,Completed
+S206,P080,CC17,Group therapy,2025-12-16,12,0,11,11,Completed
+S207,P054,CC12,Psychiatric review,2025-10-23,2,500,18,7,Completed
+S208,P110,CC09,Individual therapy,2025-09-15,7,500,11,15,Completed
+S209,P052,CC15,Group therapy,2025-03-22,3,8000,7,17,Completed
+S210,P003,CC18,Psychiatric review,2025-09-25,8,15000,20,12,Not required
+S211,P099,CC21,Family counselling,2026-02-23,7,0,10,6,Completed
+S212,P041,CC13,Individual therapy,2025-08-23,8,2500,17,10,Not required
+S213,P006,CC30,Family counselling,2025-11-07,7,500,12,11,Completed
+S214,P025,CC21,Crisis support,2025-12-23,11,500,8,15,Not required
+S215,P013,CC30,Family counselling,2025-08-01,6,2500,17,9,Not required
+S216,P117,CC08,Individual therapy,2026-07-28,7,8000,12,16,Completed
+S217,P098,CC14,Psychiatric review,2025-02-18,5,8000,6,9,Not required
+S218,P008,CC08,Individual therapy,2025-05-07,7,1000,19,7,Scheduled
+S219,P021,CC14,Crisis support,2025-08-11,1,500,14,6,Not required
+S220,P098,CC07,Group therapy,2025-10-06,1,2500,13,16,Completed
+S221,P068,CC23,Individual therapy,2026-02-12,9,500,13,12,Scheduled
+S222,P025,CC12,Psychiatric review,2026-05-20,5,1000,12,3,Completed
+S223,P079,CC11,Individual therapy,2025-10-21,5,500,14,12,
+S224,P068,CC22,Crisis support,2025-10-04,3,1500,18,12,Scheduled
+S225,P045,CC22,Crisis support,2026-03-14,5,500,17,9,Completed
+S226,P060,CC11,Psychiatric review,2025-04-17,3,0,14,3,Missed
+S227,P012,CC25,Individual therapy,2026-10-20,9,8000,5,3,Not required
+S228,P032,CC22,Psychiatric review,2026-02-24,9,0,6,7,Completed
+S229,P096,CC28,Individual therapy,2026-09-03,6,1000,10,15,Scheduled
+S230,P092,CC29,Individual therapy,2026-03-05,1,0,14,11,Scheduled
+S231,P013,CC13,Family counselling,2026-01-10,7,0,9,8,Completed
+S232,P031,CC18,Individual therapy,2025-03-14,7,0,16,5,Completed
+S233,P078,CC02,Group therapy,2026-09-26,10,0,18,15,Not required
+S234,P020,CC29,Crisis support,2025-01-30,10,4000,13,5,Scheduled
+S235,P018,CC21,Individual therapy,2025-07-07,4,500,9,9,Missed
+S236,P093,CC15,Individual therapy,2025-12-30,8,8000,6,8,Scheduled
+S237,P060,CC20,Crisis support,2026-03-27,6,1000,14,11,Scheduled
+S238,P063,CC27,Individual therapy,2025-07-14,4,1000,8,8,Completed
+S239,P006,CC18,Family counselling,2025-06-05,4,1000,13,7,Completed
+S240,P032,CC15,Crisis support,2025-06-21,2,1000,5,12,Missed
+S241,P093,CC19,Crisis support,2025-02-10,2,2500,15,9,Not required
+S242,P043,CC23,Psychiatric review,2025-03-04,12,500,5,3,Completed
+S243,P002,CC24,Individual therapy,2025-01-23,4,500,16,14,
+S244,P060,CC12,Individual therapy,2025-12-26,5,4000,11,9,Not required
+S245,P023,CC13,Family counselling,2025-03-16,8,8000,15,5,Completed
+S246,P083,CC22,Family counselling,2026-07-14,6,4000,7,16,Not required
+S247,P031,CC11,Group therapy,2026-11-03,4,500,14,11,Completed
+S248,P115,CC05,Individual therapy,2025-04-28,11,2500,6,17,Scheduled
+S249,P005,CC29,Individual therapy,2026-09-04,7,1000,13,8,Missed
+S250,P083,CC01,Individual therapy,2026-01-15,8,1000,7,11,Scheduled
+S251,P034,CC24,Psychiatric review,2026-11-10,2,0,20,15,Completed
+S252,P010,CC03,Group therapy,2025-10-17,12,1000,6,17,Missed
+S253,P089,CC22,Crisis support,2026-03-16,7,0,16,7,Scheduled
+S254,P002,CC19,Psychiatric review,2026-10-30,2,500,12,9,Scheduled
+S255,P011,CC23,Individual therapy,2025-01-07,2,4000,14,15,Not required
+S256,P050,CC29,Psychiatric review,2025-07-15,8,0,10,16,Completed
+S257,P031,CC30,Group therapy,2026-02-25,2,0,10,6,Scheduled
+S258,P056,CC07,Psychiatric review,2026-07-22,11,0,14,17,Missed
+S259,P079,CC12,Psychiatric review,2025-07-12,9,8000,15,9,Completed
+S260,P073,CC15,Family counselling,2026-07-13,12,1000,11,15,Completed
+S261,P087,CC25,Family counselling,2025-05-28,1,500,11,3,
+S262,P083,CC05,Individual therapy,2026-10-31,9,2500,15,9,Missed
+S263,P009,CC15,Individual therapy,2025-07-21,1,4000,17,10,Completed
+S264,P099,CC08,Psychiatric review,2026-03-20,10,500,19,7,Missed
+S265,P021,CC10,Individual therapy,2026-02-23,10,1500,10,4,Not required
+S266,P073,CC26,Individual therapy,2026-03-03,2,2500,8,7,Scheduled
+S267,P028,CC16,Individual therapy,2026-04-24,6,1500,15,8,Scheduled
+S268,P062,CC08,Psychiatric review,2026-04-20,6,0,13,14,Scheduled
+S269,P110,CC01,Individual therapy,2025-05-06,1,4000,10,4,Missed
+S270,P115,CC12,Psychiatric review,2026-01-30,7,1000,8,16,Completed
+S271,P007,CC05,Crisis support,2026-07-30,8,500,16,8,Completed
+S272,P080,CC03,Individual therapy,2025-11-21,2,1000,7,8,Not required
+S273,P016,CC01,Individual therapy,2026-01-27,8,0,8,3,Missed
+S274,P097,CC04,Individual therapy,2026-11-19,9,0,7,16,Scheduled
+S275,P004,CC08,Family counselling,2026-09-20,6,2500,19,3,Completed
+S276,P004,CC03,Individual therapy,2026-03-16,5,0,6,16,Completed
+S277,P103,CC10,Group therapy,2025-07-23,12,500,18,13,Completed
+S278,P040,CC02,Individual therapy,2026-05-01,9,1000,9,12,Missed
+S279,P017,CC11,Family counselling,2025-01-31,12,0,6,5,Not required
+S280,P101,CC25,Group therapy,2026-01-23,11,15000,10,16,Completed
+S281,P103,CC10,Family counselling,2026-09-17,9,0,7,12,Completed
+S282,P052,CC21,Crisis support,2026-03-10,1,500,10,12,Missed
+S283,P093,CC14,Individual therapy,2026-01-11,11,500,19,17,Completed
+S284,P052,CC07,Family counselling,2025-12-10,3,0,15,14,Scheduled
+S285,P036,CC27,Individual therapy,2026-03-19,9,0,14,5,Completed
+S286,P038,CC27,Family counselling,2026-08-02,11,2500,13,6,Scheduled
+S287,P103,CC02,Psychiatric review,2025-03-16,2,15000,5,4,Not required
+S288,P050,CC09,Family counselling,2026-07-11,12,0,20,11,Scheduled
+S289,P063,CC16,Individual therapy,2026-10-28,4,1500,20,12,Completed
+S290,P101,CC13,Individual therapy,2025-06-04,4,2500,10,14,Completed
+S291,P116,CC09,Group therapy,2026-03-06,2,4000,13,13,
+S292,P063,CC20,Group therapy,2025-12-29,3,1000,15,16,Scheduled
+S293,P062,CC04,Individual therapy,2026-03-24,3,500,8,9,Scheduled
+S294,P099,CC22,Group therapy,2025-08-22,1,500,15,9,Scheduled
+S295,P007,CC10,Individual therapy,2026-07-17,6,1500,16,17,Scheduled
+S296,P027,CC26,Group therapy,2025-09-19,8,2500,6,8,Scheduled
+S297,P092,CC26,Family counselling,2025-05-05,12,0,17,17,Completed
+S298,P086,CC22,Group therapy,2025-09-02,3,500,8,5,Scheduled
+S299,P014,CC12,Individual therapy,2026-06-26,5,8000,5,8,Scheduled
+S300,P071,CC17,Group therapy,2026-04-30,1,2500,7,17,Not required

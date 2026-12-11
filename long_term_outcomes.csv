@@ -1,0 +1,67 @@
+outcome_id,patient_id,months_since_treatment,current_employment,relapse,social_support,quality_of_life_score,still_attending_support_group
+O001,P001,7,Unemployed,Yes,Strong,38,Yes
+O002,P003,11,Employed,No,Moderate,86,No
+O003,P004,4,Employed,No,Strong,60,No
+O004,P005,25,Casual worker,No,Strong,50,No
+O005,P006,12,Unemployed,Yes,Moderate,69,No
+O006,P007,26,Casual worker,No,Strong,74,No
+O007,P008,12,Self-employed,No,Moderate,78,No
+O008,P009,24,Unemployed,No,Strong,49,No
+O009,P011,16,Unemployed,No,Moderate,46,No
+O010,P012,13,Self-employed,Yes,Weak,57,Yes
+O011,P013,25,Self-employed,Yes,Moderate,70,No
+O012,P014,4,Unemployed,No,Moderate,95,Yes
+O013,P015,11,Employed,Yes,Moderate,54,Yes
+O014,P019,32,Self-employed,No,Weak,87,No
+O015,P021,7,Student,No,Moderate,70,Yes
+O016,P026,11,Casual worker,No,Moderate,35,Yes
+O017,P027,28,Self-employed,No,Weak,67,Yes
+O018,P030,23,Self-employed,No,Weak,35,No
+O019,P032,23,Employed,Yes,Moderate,74,No
+O020,P033,28,Unemployed,Yes,Moderate,43,No
+O021,P038,26,Self-employed,No,Weak,95,Yes
+O022,P044,25,Casual worker,Yes,Moderate,69,No
+O023,P048,29,Self-employed,Yes,Strong,32,No
+O024,P050,19,Self-employed,No,Strong,53,Yes
+O025,P052,33,Unemployed,No,Weak,48,Yes
+O026,P053,36,Student,No,Strong,47,Yes
+O027,P055,14,Self-employed,Yes,Weak,93,No
+O028,P056,14,Self-employed,Yes,Moderate,64,No
+O029,P058,35,Casual worker,Yes,Moderate,91,No
+O030,P059,30,Employed,No,Strong,30,Yes
+O031,P061,28,Casual worker,No,Strong,54,No
+O032,P065,17,Employed,No,Weak,74,No
+O033,P069,3,Student,No,Weak,78,No
+O034,P073,16,Unemployed,No,Moderate,45,No
+O035,P075,30,Self-employed,No,Moderate,48,Yes
+O036,P076,29,Casual worker,No,Moderate,52,Yes
+O037,P077,15,Employed,No,Moderate,54,No
+O038,P078,25,Employed,No,Moderate,45,No
+O039,P082,23,Unemployed,No,Strong,83,No
+O040,P083,25,Self-employed,No,Moderate,30,Yes
+O041,P084,7,Unemployed,No,Weak,71,No
+O042,P086,22,Employed,No,Weak,48,Yes
+O043,P087,17,Employed,No,Strong,63,No
+O044,P089,18,Employed,No,Weak,84,No
+O045,P090,10,Employed,Yes,Moderate,47,No
+O046,P092,10,Self-employed,Yes,Moderate,63,Yes
+O047,P093,7,Student,No,Strong,74,Yes
+O048,P094,27,Casual worker,No,Moderate,35,Yes
+O049,P095,33,Student,Yes,Moderate,50,Yes
+O050,P096,1,Employed,No,Moderate,77,No
+O051,P097,34,Self-employed,Yes,Weak,68,No
+O052,P101,4,Employed,Yes,Moderate,60,Yes
+O053,P103,17,Employed,No,Moderate,39,No
+O054,P104,4,Unemployed,Yes,Weak,59,No
+O055,P105,26,Employed,Yes,Moderate,47,No
+O056,P107,4,Employed,No,Strong,89,Yes
+O057,P108,1,Casual worker,No,Moderate,44,No
+O058,P109,7,Self-employed,No,Strong,33,Yes
+O059,P110,30,Self-employed,No,Moderate,92,Yes
+O060,P113,9,Employed,No,Strong,69,Yes
+O061,P114,35,Employed,Yes,Strong,38,No
+O062,P116,8,Casual worker,No,Weak,38,Yes
+O063,P117,24,Employed,Yes,Strong,55,Yes
+O064,P118,19,Self-employed,No,Moderate,33,Yes
+O065,P119,36,Employed,No,Strong,45,No
+O066,P120,27,Self-employed,No,Moderate,44,No

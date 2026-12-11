@@ -1,0 +1,161 @@
+challenge_id,patient_id,challenge_type,severity,reported_date,resolved
+CH001,P028,Stigma,Low,2026-05-09,Yes
+CH002,P049,Work absence,High,2025-11-10,Yes
+CH003,P036,Stigma,High,2026-08-29,Partially
+CH004,P013,Stigma,Low,2026-01-10,Yes
+CH005,P096,Cost of care,Medium,2026-10-01,Yes
+CH006,P036,Work absence,Medium,2025-01-25,Partially
+CH007,P101,Transport cost,Low,2025-11-30,Partially
+CH008,P026,Lack of specialist,High,2025-12-21,No
+CH009,P086,Family rejection,Medium,2025-04-26,Yes
+CH010,P004,Cost of care,Low,2025-02-17,Yes
+CH011,P095,Distance to facility,Medium,2025-04-09,No
+CH012,P082,Stigma,High,2026-04-04,Yes
+CH013,P064,Cost of care,Low,2026-06-07,Yes
+CH014,P038,Distance to facility,Medium,2026-08-20,No
+CH015,P088,Work absence,Medium,2026-02-09,Partially
+CH016,P120,Cost of care,Low,2025-08-02,No
+CH017,P087,Stigma,Low,2026-11-16,No
+CH018,P022,Stigma,Medium,2026-05-18,No
+CH019,P002,Stigma,Medium,2026-03-24,Yes
+CH020,P031,Work absence,High,2026-07-30,No
+CH021,P119,Distance to facility,High,2025-09-15,Yes
+CH022,P011,Distance to facility,High,2025-05-01,Yes
+CH023,P092,Family rejection,Medium,2025-02-23,No
+CH024,P046,Cost of care,High,2025-11-27,Yes
+CH025,P096,Distance to facility,Medium,2025-08-29,Partially
+CH026,P062,Distance to facility,Medium,2026-06-14,Yes
+CH027,P069,Long waiting time,Low,2026-04-28,No
+CH028,P064,Privacy concerns,Low,2025-07-06,No
+CH029,P102,Family rejection,High,2026-10-18,Yes
+CH030,P010,Distance to facility,Medium,2025-09-19,Yes
+CH031,P040,Transport cost,Medium,2025-12-30,No
+CH032,P110,Cost of care,Medium,2026-05-06,No
+CH033,P024,Cost of care,Medium,2026-03-07,Partially
+CH034,P099,Stigma,Medium,2025-08-27,No
+CH035,P044,Stigma,Medium,2025-10-31,No
+CH036,P112,Long waiting time,High,2025-10-25,No
+CH037,P060,Lack of specialist,High,2025-03-17,No
+CH038,P062,Work absence,Medium,2026-12-01,No
+CH039,P087,Long waiting time,Medium,2025-11-29,No
+CH040,P017,Long waiting time,Medium,2026-10-04,No
+CH041,P065,Cost of care,High,2026-04-19,No
+CH042,P119,Cost of care,Medium,2025-10-10,No
+CH043,P095,Long waiting time,Medium,2026-08-14,No
+CH044,P095,Distance to facility,Low,2025-03-13,Yes
+CH045,P106,Transport cost,Medium,2025-09-20,Yes
+CH046,P057,Cost of care,Medium,2026-07-29,No
+CH047,P055,Cost of care,High,2025-01-12,No
+CH048,P106,Distance to facility,Medium,2025-05-21,Partially
+CH049,P053,Stigma,Medium,2026-07-09,Yes
+CH050,P056,Cost of care,High,2025-01-17,No
+CH051,P098,Family rejection,High,2025-03-04,Partially
+CH052,P009,Cost of care,Medium,2025-09-10,Yes
+CH053,P022,Lack of specialist,Medium,2026-04-10,Partially
+CH054,P013,Stigma,Medium,2026-01-11,Partially
+CH055,P089,Cost of care,High,2026-06-04,No
+CH056,P048,Stigma,Low,2025-03-31,No
+CH057,P018,Transport cost,High,2026-09-22,Partially
+CH058,P115,Distance to facility,High,2025-06-24,No
+CH059,P076,Family rejection,Medium,2025-03-17,No
+CH060,P040,Cost of care,Low,2026-09-05,Partially
+CH061,P017,Family rejection,Medium,2026-10-25,No
+CH062,P015,Stigma,Medium,2026-02-04,No
+CH063,P106,Lack of specialist,Low,2025-03-12,Yes
+CH064,P015,Long waiting time,Medium,2025-06-29,No
+CH065,P079,Work absence,High,2025-05-04,Yes
+CH066,P063,Stigma,Medium,2026-01-16,Partially
+CH067,P119,Cost of care,High,2025-10-20,No
+CH068,P039,Cost of care,Low,2025-07-14,Yes
+CH069,P013,Transport cost,Medium,2025-08-16,No
+CH070,P081,Long waiting time,Low,2026-03-07,Yes
+CH071,P032,Family rejection,Medium,2026-03-12,No
+CH072,P009,Stigma,High,2026-04-06,Partially
+CH073,P040,Stigma,Medium,2026-09-10,Partially
+CH074,P020,Cost of care,Low,2025-01-21,Yes
+CH075,P090,Medication shortage,Medium,2025-03-05,Yes
+CH076,P091,Lack of specialist,Medium,2025-06-14,No
+CH077,P085,Medication shortage,Medium,2025-01-27,Partially
+CH078,P082,Stigma,High,2025-11-07,No
+CH079,P077,Lack of specialist,High,2025-10-12,No
+CH080,P080,Lack of specialist,Medium,2026-10-22,No
+CH081,P073,Stigma,Medium,2025-10-08,Partially
+CH082,P063,Transport cost,Medium,2025-06-13,No
+CH083,P076,Medication shortage,Low,2025-08-12,Yes
+CH084,P044,Work absence,Medium,2025-05-26,Yes
+CH085,P038,Family rejection,Medium,2025-01-30,Partially
+CH086,P083,Stigma,Medium,2025-02-14,Yes
+CH087,P060,Stigma,Medium,2026-04-16,No
+CH088,P071,Medication shortage,Low,2025-02-03,No
+CH089,P099,Cost of care,Medium,2026-10-15,Yes
+CH090,P048,Family rejection,Low,2026-03-03,Yes
+CH091,P018,Family rejection,Low,2025-08-09,No
+CH092,P016,Lack of specialist,High,2026-06-18,Partially
+CH093,P055,Privacy concerns,Low,2026-11-23,Partially
+CH094,P039,Stigma,Medium,2026-01-02,Partially
+CH095,P068,Stigma,Low,2026-07-04,No
+CH096,P059,Cost of care,High,2026-08-05,No
+CH097,P089,Distance to facility,Medium,2025-04-26,No
+CH098,P096,Stigma,Medium,2025-08-27,No
+CH099,P062,Stigma,Medium,2025-12-01,Partially
+CH100,P104,Transport cost,High,2026-03-17,Yes
+CH101,P013,Medication shortage,High,2025-05-28,No
+CH102,P109,Cost of care,Medium,2025-01-09,No
+CH103,P081,Stigma,High,2025-10-15,Yes
+CH104,P113,Work absence,High,2026-01-23,Yes
+CH105,P101,Cost of care,High,2025-02-19,Partially
+CH106,P006,Cost of care,Medium,2026-06-01,Partially
+CH107,P083,Cost of care,Medium,2026-09-30,No
+CH108,P077,Long waiting time,Medium,2026-08-10,Yes
+CH109,P060,Cost of care,High,2026-11-08,Yes
+CH110,P090,Medication shortage,Medium,2025-10-05,Partially
+CH111,P014,Distance to facility,Medium,2025-10-27,No
+CH112,P095,Long waiting time,Medium,2026-08-12,No
+CH113,P054,Stigma,High,2026-10-11,No
+CH114,P004,Distance to facility,High,2026-09-10,No
+CH115,P039,Lack of specialist,Low,2026-08-30,No
+CH116,P072,Family rejection,High,2025-05-15,Partially
+CH117,P025,Family rejection,Medium,2026-08-03,No
+CH118,P077,Long waiting time,High,2025-05-27,No
+CH119,P032,Work absence,Medium,2026-05-05,No
+CH120,P059,Transport cost,Medium,2026-04-23,No
+CH121,P102,Family rejection,High,2025-06-08,No
+CH122,P063,Cost of care,Medium,2026-01-19,Yes
+CH123,P038,Cost of care,High,2025-06-12,No
+CH124,P120,Stigma,Medium,2026-03-17,Yes
+CH125,P092,Lack of specialist,Medium,2025-07-08,No
+CH126,P053,Distance to facility,Medium,2026-02-19,No
+CH127,P094,Distance to facility,Medium,2025-12-05,Partially
+CH128,P067,Work absence,Medium,2026-08-30,Yes
+CH129,P028,Work absence,Low,2025-06-30,No
+CH130,P003,Work absence,Medium,2025-10-15,No
+CH131,P109,Stigma,Low,2025-07-06,No
+CH132,P118,Lack of specialist,High,2025-05-18,No
+CH133,P098,Stigma,High,2025-05-10,No
+CH134,P080,Cost of care,Medium,2025-07-13,No
+CH135,P022,Cost of care,High,2025-11-12,Yes
+CH136,P096,Stigma,Medium,2025-05-24,Yes
+CH137,P038,Distance to facility,Medium,2025-01-16,No
+CH138,P072,Transport cost,High,2025-10-29,No
+CH139,P119,Cost of care,High,2026-02-27,Yes
+CH140,P072,Family rejection,Medium,2025-09-02,Yes
+CH141,P062,Long waiting time,High,2025-04-17,Yes
+CH142,P057,Stigma,Medium,2025-03-29,No
+CH143,P006,Distance to facility,High,2025-05-09,No
+CH144,P078,Stigma,Low,2025-12-07,Partially
+CH145,P032,Long waiting time,Medium,2025-01-04,Partially
+CH146,P099,Distance to facility,Medium,2025-11-23,No
+CH147,P010,Cost of care,High,2026-02-14,Yes
+CH148,P003,Cost of care,Low,2025-11-02,Yes
+CH149,P059,Long waiting time,High,2026-08-30,Yes
+CH150,P076,Work absence,Low,2025-08-13,Partially
+CH151,P049,Stigma,Medium,2025-12-14,No
+CH152,P059,Family rejection,Medium,2025-11-17,Yes
+CH153,P031,Lack of specialist,Medium,2026-07-13,No
+CH154,P093,Medication shortage,Medium,2025-06-30,No
+CH155,P069,Transport cost,Medium,2026-09-10,No
+CH156,P062,Long waiting time,Low,2026-01-21,Yes
+CH157,P052,Lack of specialist,Low,2026-09-10,Partially
+CH158,P089,Work absence,Medium,2025-04-18,No
+CH159,P041,Distance to facility,High,2026-06-15,Yes
+CH160,P031,Stigma,High,2026-02-14,Partially
