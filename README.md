@@ -11,7 +11,6 @@ The data is for SQL practice and portfolio use only. It does not contain real pa
 - An estimated 75-85% of people with mental illness in Kenya go untreated.
 - Mental illness is estimated to cost Kenya about KSh 62.2 billion each year through lost productivity.
 - Nairobi has at least 30 free mental health service points, yet cost, distance, stigma and waiting time still limit access.
-- The Mosiria Care Centre has been announced as a facility open to everyone in Nairobi.
 
 ## Learning Objectives
 1. Describe the social and economic causes of depression and stress in Nairobi.
